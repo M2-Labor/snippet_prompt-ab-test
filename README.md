@@ -1,5 +1,7 @@
 # prompt-ab-test
 
+[![CI](https://github.com/M2-Labor/snippet_prompt-ab-test/actions/workflows/ci.yml/badge.svg)](https://github.com/M2-Labor/snippet_prompt-ab-test/actions/workflows/ci.yml)
+
 Compara dois prompts (v1 e v2) em um conjunto de casos com resposta esperada.
 
 **Objetivo:** medir quantitativamente se o prompt v2 (com few-shot + definição de
