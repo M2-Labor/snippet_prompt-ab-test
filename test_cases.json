@@ -1,0 +1,12 @@
+[
+  {"texto": "meu pedido atrasou 5 dias e ninguém responde", "esperado": "urgente"},
+  {"texto": "tudo certo, obrigado pelo atendimento", "esperado": "normal"},
+  {"texto": "PROMOÇÃO IMPERDÍVEL clique aqui e ganhe prêmio", "esperado": "spam"},
+  {"texto": "preciso cancelar minha assinatura hoje", "esperado": "urgente"},
+  {"texto": "qual o horário de funcionamento?", "esperado": "normal"},
+  {"texto": "quero meu dinheiro de volta, produto veio quebrado", "esperado": "urgente"},
+  {"texto": "vocês têm loja física em São Paulo?", "esperado": "normal"},
+  {"texto": "GANHE R$ 500 POR DIA TRABALHANDO DE CASA", "esperado": "spam"},
+  {"texto": "meu acesso foi bloqueado e não consigo entrar", "esperado": "urgente"},
+  {"texto": "bom dia, tudo bem?", "esperado": "normal"}
+]
