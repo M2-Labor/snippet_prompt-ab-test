@@ -67,4 +67,4 @@ jobs:
       - name: Testes
         shell: bash
         run: |
-          "$PY" -m pytest -q --cov=ab_test --cov-report=term --cov-fail-under=50
+          "$PY" -m pytest -q --cov=ab_test --cov=biblioteca --cov-report=term --cov-fail-under=50

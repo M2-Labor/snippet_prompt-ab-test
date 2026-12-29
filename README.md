@@ -116,6 +116,13 @@ o ganho concentrado nesse tipo de caso.
 adoção de prompt, o próximo passo seria ampliar o test set para 50–100 casos e
 rodar cada prompt 3× para medir variância.
 
+## Biblioteca de prompts (proposta 30 absorvida)
+
+`prompts/biblioteca.json` versiona prompts reutilizáveis (`classificacao`,
+`resumo`, `extracao_prazo`) com placeholders `{{variavel}}`; `biblioteca.py`
+valida, adiciona versões, lista versões e renderiza com erro explícito para
+variável ausente (9 testes offline em `test_biblioteca.py`).
+
 ## Limitação
 
 - Test set pequeno (10 casos) — não é estatisticamente robusto

@@ -1,0 +1,17 @@
+[
+  {
+    "nome": "classificacao",
+    "versao": "v1",
+    "template": "Classifique a mensagem do cliente em urgente, normal ou spam. Responda apenas a palavra.\nMensagem: {{texto}}"
+  },
+  {
+    "nome": "resumo",
+    "versao": "v1",
+    "template": "Resuma em uma frase o chamado abaixo, sem inventar fatos.\nChamado: {{texto}}"
+  },
+  {
+    "nome": "extracao_prazo",
+    "versao": "v1",
+    "template": "Extraia o prazo mencionado no texto (ISO 8601) ou null.\nTexto: {{texto}}"
+  }
+]
