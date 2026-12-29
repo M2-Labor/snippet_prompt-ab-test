@@ -13,6 +13,14 @@ Chave da OpenRouter em `OPENROUTER_API_KEY` (veja `.env.example`).
 
 ## Rodar
 
+Modo automático (cria `.venv`, instala `requirements.txt` e roda):
+
+```bash
+python run.py
+```
+
+Ou manual:
+
 ```bash
 pip install -r requirements.txt
 ```
@@ -46,7 +54,7 @@ Modelos gratuitos têm limite de 20 req/min — se receber `429`, aguarde 1 minu
 - Comparo prompts de forma **quantitativa** (acurácia v1 vs v2), não qualitativa
 - Tenho um **conjunto de teste versionado** (`test_cases.json`) com resposta esperada
 - Tenho **prompts versionados** (`prompts/v1.md`, `prompts/v2.md`) — não hardcoded
-- Reuso o schema Pydantic do snippet 03 (mesma validação, então a comparação é justa)
+- Reuso o schema Pydantic do `llm-structured-output` (mesma validação, então a comparação é justa)
 - Identifico **onde** v2 melhorou sobre v1 e **onde** piorou
 - Meço latência por prompt
 
@@ -94,7 +102,7 @@ v2 classificou como `urgente` — a definição explícita de categorias em v2
 (`urgente: ... reembolso`) resolveu.
 
 **Observação importante — o caso `"preciso cancelar minha assinatura hoje"` passou
-no v1 aqui, embora tenha falhado no v1 do snippet 03** (mesmo prompt, mesmo modelo,
+no v1 aqui, embora tenha falhado no v1 do `llm-structured-output`** (mesmo prompt, mesmo modelo,
 `temperature=0`). Isso indica **não-determinismo** do provedor: `temperature=0` reduz
 mas não elimina variabilidade. Para uma comparação estatisticamente robusta seria
 preciso rodar cada prompt N vezes e comparar médias — não foi o escopo deste snippet.
@@ -122,7 +130,7 @@ rodar cada prompt 3× para medir variância.
 04-prompt-ab-test/
 ├── ab_test.py           # runner do AB test
 ├── prompts/
-│   ├── v1.md            # prompt baseline (mesmo do snippet 03)
+│   ├── v1.md            # prompt baseline (mesmo do llm-structured-output)
 │   └── v2.md            # prompt com few-shot + definição de categorias
 ├── test_cases.json      # 10 casos com resposta esperada
 ├── requirements.txt     # openai, pydantic

@@ -1,4 +1,4 @@
-name: CI
+name: CI 04/09 - prompt-ab-test
 
 on:
   push:
